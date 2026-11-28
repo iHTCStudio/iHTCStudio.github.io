@@ -1,0 +1,38 @@
+{%- assign ch = include.channel -%}
+{%- assign locales = ch.locales | join: " " -%}
+<article class="community-card community-card--{{ ch.accent }}"
+         data-community-card
+         data-locales="{{ locales }}"
+         hidden>
+  <div class="community-card__body">
+    <h3 class="community-card__title">{% include locale-field.html object=ch.names tag="span" %}</h3>
+    <p class="community-card__subtitle">{% include locale-field.html object=ch.subtitles tag="span" %}</p>
+  </div>
+  <div class="community-card__actions" role="group">
+    {%- if ch.qr -%}
+    <button type="button"
+            class="btn btn--secondary community-card__btn"
+            data-community-qr
+            data-qr-src="{{ ch.qr | relative_url }}"
+            data-qr-title="{{ ch.names.en | escape }}">
+      {% include i18n-spans.html section="community_page" key="btn_qr" inline=true %}
+    </button>
+    {%- endif -%}
+    {%- if ch.copy -%}
+    <button type="button"
+            class="btn btn--secondary community-card__btn"
+            data-community-copy
+            data-copy-value="{{ ch.copy | escape }}">
+      {% include i18n-spans.html section="community_page" key="btn_copy" inline=true %}
+    </button>
+    {%- endif -%}
+    {%- if ch.open_url -%}
+    <a href="{{ ch.open_url }}"
+       class="btn btn--secondary community-card__btn"
+       target="_blank"
+       rel="noopener noreferrer">
+      {% include i18n-spans.html section="community_page" key="btn_open" inline=true %}
+    </a>
+    {%- endif -%}
+  </div>
+</article>

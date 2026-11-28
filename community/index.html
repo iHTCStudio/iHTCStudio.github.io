@@ -1,0 +1,83 @@
+---
+layout: default
+page_type: community
+permalink: /community/
+title: Community
+---
+<section class="section section--tight community-hero">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">
+        {% include i18n-spans.html section="community_page" key="eyebrow" %}
+      </span>
+      <h1>
+        {% include i18n-spans.html section="community_page" key="title" %}
+      </h1>
+      <p class="lead">
+        {% include i18n-spans.html section="community_page" key="subtitle" %}
+      </p>
+      <p class="community-hero__note">
+        {% include i18n-spans.html section="community_page" key="email_note" %}
+        <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight community-page" data-community-page>
+  <div class="container container--wide">
+    <h2 class="community-section__title">
+      {% include i18n-spans.html section="community_page" key="section_studio" %}
+    </h2>
+    <div class="community-grid" data-community-grid="studio">
+      {%- for ch in site.data.community.channels -%}
+        {%- if ch.section == "studio" -%}
+          {% include community-channel-card.html channel=ch %}
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+
+    <div data-community-block="iwidget" hidden>
+    <h2 class="community-section__title community-section__title--spaced">
+      {% include i18n-spans.html section="community_page" key="section_iwidget" %}
+    </h2>
+    <p class="community-section__lead">
+      {% include i18n-spans.html section="community_page" key="section_iwidget_lead" %}
+    </p>
+    <div class="community-grid" data-community-grid="iwidget">
+      {%- for ch in site.data.community.channels -%}
+        {%- if ch.section == "iwidget" -%}
+          {% include community-channel-card.html channel=ch %}
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    </div>
+
+    <p class="community-disclaimer">
+      {% include i18n-spans.html section="community_page" key="disclaimer" %}
+    </p>
+  </div>
+</section>
+
+<div class="community-modal" data-community-modal hidden aria-hidden="true">
+  <div class="community-modal__backdrop" data-community-modal-dismiss tabindex="-1"></div>
+  <div class="community-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="community-modal-title">
+    <button type="button" class="community-modal__close" data-community-modal-dismiss aria-label="Close">&times;</button>
+    <h2 id="community-modal-title" class="community-modal__title">
+      {% include i18n-spans.html section="community_page" key="modal_title" %}
+    </h2>
+    <div class="community-modal__qr-wrap">
+      <img class="community-modal__qr" data-community-modal-img src="" alt="" width="280" height="280" loading="lazy" decoding="async">
+    </div>
+    <p class="community-modal__hint">
+      {% include i18n-spans.html section="community_page" key="modal_hint" %}
+    </p>
+  </div>
+</div>
+
+<div class="sr-only" aria-live="polite" data-community-toast></div>
+<div hidden data-community-copied-labels>
+  {% include i18n-spans.html section="community_page" key="btn_copied" %}
+</div>
+
+<script src="{{ '/assets/js/community.js' | relative_url }}" defer></script>
