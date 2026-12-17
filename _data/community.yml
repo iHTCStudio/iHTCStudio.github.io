@@ -1,0 +1,247 @@
+# Studio-wide & iWidget community channels (aligned with iWidget CommunityChannel / FeedbackCommunity).
+channels:
+  - id: wechat_official
+    section: studio
+    locales:
+      - en
+      - zh-CN
+      - zh-TW
+      - ja
+      - ko
+      - ru
+      - th
+      - de
+      - fr
+      - tr
+    qr: /assets/community/community-wechat-official.jpg
+    open_url: null
+    copy: null
+    accent: wechat
+    names:
+      en: WeChat Official Account
+      zh-CN: 微信公众号
+      zh-TW: 微信公眾號
+      ja: WeChat公式アカウント
+      ko: WeChat 공식 계정
+      ru: Официальный аккаунт WeChat
+      th: บัญชีทางการ WeChat
+      de: WeChat-Offizialkonto
+      fr: Compte officiel WeChat
+      tr: WeChat Resmî Hesap
+    subtitles:
+      en: Scan to follow tutorials and release notes.
+      zh-CN: 扫码关注教程与版本动态。
+      zh-TW: 掃碼關注教學與版本動態。
+      ja: チュートリアルと更新情報をフォロー。
+      ko: 스캔하여 튜토리얼과 업데이트를 팔로우하세요.
+      ru: Сканируйте, чтобы следить за обновлениями.
+      th: สแกนเพื่อติดตามบทช่วยสอนและอัปเดต
+      de: Scannen für Tutorials und Updates.
+      fr: Scannez pour suivre tutoriels et mises à jour.
+      tr: Eğitimler ve sürüm notları için tarayın.
+
+  - id: xiaohongshu
+    section: studio
+    locales:
+      - en
+      - zh-CN
+      - zh-TW
+      - ja
+      - ko
+      - ru
+      - th
+      - de
+      - fr
+      - tr
+    qr: /assets/community/community-xiaohongshu.jpg
+    open_url: https://www.xiaohongshu.com/user/profile/5905b48150c4b445b772400d
+    copy: null
+    accent: redbook
+    names:
+      en: Xiaohongshu (RED)
+      zh-CN: 小红书
+      zh-TW: 小紅書
+      ja: 小紅書（RED）
+      ko: 샤오홍슈(RED)
+      ru: Xiaohongshu (RED)
+      th: Xiaohongshu (RED)
+      de: Xiaohongshu (RED)
+      fr: Xiaohongshu (RED)
+      tr: Xiaohongshu (RED)
+    subtitles:
+      en: Tips, previews, and behind-the-scenes for our apps.
+      zh-CN: 应用技巧、预览与幕后分享。
+      zh-TW: 應用技巧、預覽與幕後分享。
+      ja: アプリのヒントとプレビュー。
+      ko: 앱 팁과 미리보기를 공유합니다.
+      ru: Советы и анонсы приложений.
+      th: เคล็ดลับและตัวอย่างแอปของเรา
+      de: Tipps und Einblicke zu unseren Apps.
+      fr: Astuces et aperçus de nos apps.
+      tr: Uygulama ipuçları ve önizlemeler.
+
+  - id: x
+    section: studio
+    locales:
+      - en
+      - zh-CN
+      - zh-TW
+      - ja
+      - ko
+      - ru
+      - th
+      - de
+      - fr
+      - tr
+    qr: null
+    open_url: https://x.com/iHTCboy
+    copy: iHTCboy
+    accent: x
+    names:
+      en: X
+      zh-CN: X
+      zh-TW: X
+      ja: X
+      ko: X
+      ru: X
+      th: X
+      de: X
+      fr: X
+      tr: X
+    subtitles:
+      en: "@iHTCboy — feedback, tips, and release notes."
+      zh-CN: "@iHTCboy — 反馈、技巧与版本动态。"
+      zh-TW: "@iHTCboy — 回饋、技巧與版本動態。"
+      ja: "@iHTCboy — フィードバックと更新情報。"
+      ko: "@iHTCboy — 피드백과 업데이트."
+      ru: "@iHTCboy — отзывы и новости релизов."
+      th: "@iHTCboy — ข้อเสนอแนะและอัปเดต"
+      de: "@iHTCboy — Feedback und Release-Infos."
+      fr: "@iHTCboy — retours et notes de version."
+      tr: "@iHTCboy — geri bildirim ve sürüm notları."
+
+  - id: wechat_channels
+    section: studio
+    locales:
+      - zh-CN
+      - zh-TW
+    qr: /assets/community/community-wechat-channels.jpg
+    open_url: null
+    copy: null
+    accent: wechat
+    names:
+      en: WeChat Channels
+      zh-CN: 微信视频号
+      zh-TW: 微信影音號
+      ja: WeChat Channels
+      ko: WeChat Channels
+      ru: WeChat Channels
+      th: WeChat Channels
+      de: WeChat Channels
+      fr: WeChat Channels
+      tr: WeChat Channels
+    subtitles:
+      en: Scan to follow short video updates.
+      zh-CN: 扫码关注短视频动态。
+      zh-TW: 掃碼關注短影音動態。
+      ja: Scan to follow short video updates.
+      ko: Scan to follow short video updates.
+      ru: Scan to follow short video updates.
+      th: Scan to follow short video updates.
+      de: Scan to follow short video updates.
+      fr: Scan to follow short video updates.
+      tr: Scan to follow short video updates.
+
+  - id: wechat_account
+    section: studio
+    locales:
+      - zh-CN
+      - zh-TW
+    qr: /assets/community/community-wechat-account.jpg
+    open_url: null
+    copy: null
+    accent: wechat
+    names:
+      en: WeChat contact
+      zh-CN: 微信账号
+      zh-TW: 微信帳號
+      ja: WeChat contact
+      ko: WeChat contact
+      ru: WeChat contact
+      th: WeChat contact
+      de: WeChat contact
+      fr: WeChat contact
+      tr: WeChat contact
+    subtitles:
+      en: Scan to add WeChat for direct messages.
+      zh-CN: 扫码添加微信，直接反馈与咨询。
+      zh-TW: 掃碼加入微信，直接回饋與諮詢。
+      ja: Scan to add WeChat for direct messages.
+      ko: Scan to add WeChat for direct messages.
+      ru: Scan to add WeChat for direct messages.
+      th: Scan to add WeChat for direct messages.
+      de: Scan to add WeChat for direct messages.
+      fr: Scan to add WeChat for direct messages.
+      tr: Scan to add WeChat for direct messages.
+
+  - id: douyin
+    section: studio
+    locales:
+      - zh-CN
+    qr: /assets/community/community-douyin.jpg
+    open_url: https://www.douyin.com/user/MS4wLjABAAAA57yn_4m0xUmTJtEVNyUk7z7y4PTU0-lrVESIsutL6jHyd-TTX0SgqAy4dzpYHCi3
+    copy: iHTCStudio
+    accent: douyin
+    names:
+      en: Douyin
+      zh-CN: 抖音账号
+      zh-TW: 抖音帳號
+      ja: Douyin
+      ko: Douyin
+      ru: Douyin
+      th: Douyin
+      de: Douyin
+      fr: Douyin
+      tr: Douyin
+    subtitles:
+      en: Scan or open — short videos and studio updates.
+      zh-CN: 扫码或打开抖音，观看短视频与工作室动态。
+      zh-TW: 掃碼或打開抖音，觀看短影音與工作室動態。
+      ja: Scan or open — short videos and studio updates.
+      ko: Scan or open — short videos and studio updates.
+      ru: Scan or open — short videos and studio updates.
+      th: Scan or open — short videos and studio updates.
+      de: Scan or open — short videos and studio updates.
+      fr: Scan or open — short videos and studio updates.
+      tr: Scan or open — short videos and studio updates.
+
+  - id: qq_group
+    section: iwidget
+    locales:
+      - zh-CN
+    qr: /assets/community/community-qq-group.jpg
+    open_url: null
+    copy: "1130638479"
+    accent: qq
+    names:
+      en: iWidget QQ Group
+      zh-CN: 爱组件 QQ 交流群
+      zh-TW: 愛組件 QQ 交流群
+      ja: iWidget QQ Group
+      ko: iWidget QQ Group
+      ru: iWidget QQ Group
+      th: iWidget QQ Group
+      de: iWidget QQ Group
+      fr: iWidget QQ Group
+      tr: iWidget QQ Group
+    subtitles:
+      en: Group 1130638479 — widgets, themes, and iWidget guides.
+      zh-CN: 群号 1130638479 — 组件、主题与使用说明交流（爱组件专属）。
+      zh-TW: 群號 1130638479 — 小工具、主題與使用說明交流（愛組件專屬）。
+      ja: Group 1130638479 — widgets, themes, and iWidget guides.
+      ko: Group 1130638479 — widgets, themes, and iWidget guides.
+      ru: Group 1130638479 — widgets, themes, and iWidget guides.
+      th: Group 1130638479 — widgets, themes, and iWidget guides.
+      de: Group 1130638479 — widgets, themes, and iWidget guides.
+      fr: Group 1130638479 — widgets, themes, and iWidget guides.
+      tr: Group 1130638479 — widgets, themes, and iWidget guides.
